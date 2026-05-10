@@ -1,0 +1,117 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, ini al-scale=1.0" />
+    <title>Assignment No. 2 - Image, Hyperlink and Nested Table</title>
+
+    <style>
+        body {
+            background-color: burlywood;
+            text-align: center;
+        }
+        
+        h1 {
+            background-color: brown;
+            color: white;
+        }
+        
+        table {
+            background-color: white;
+            margin: auto;
+            border-collapse: collapse;
+        }
+        
+        table,
+        th,
+        td {
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Image, Hyperlink and Nested Table</h1>
+
+    <h2>Department of Computer Engineering, SCOE, Pune</h2>
+    <h3>Web Development 2025-26</h3>
+
+
+    <!-- IMAGE -->
+
+    <h2>Student Profile Image</h2>
+
+    <img src="Student.jpg" alt="Student Photo" width="150" height="150">
+
+
+    <!-- HYPERLINK -->
+
+    <h2>Useful link</h2>
+
+    <p>Vist College Website :
+        <a href="http://scoe.sinhgad.edu/" target="_main"> Sinhgad College of Engineering</a>
+    </p>
+
+
+    <!-- Nested Table -->
+
+    <h2>Student Marks Details(Nested Table)</h2>
+
+    <table>
+
+        <tr>
+            <th>Student Name</th>
+            <th>Department</th>
+            <th>Subject Marks</th>
+        </tr>
+
+        <!-- Student 1 -->
+        <tr>
+            <td>Dhruv</td>
+            <td>Computer Engineering</td>
+            <td>
+                <table>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                    <tr>
+                        <td>Operating system</td>
+                        <td>88</td>
+                    </tr>
+                    <tr>
+                        <td>Microprocessor</td>
+                        <td>92</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- Student 2 -->
+        <tr>
+            <td>Tejasvi</td>
+            <td>Computer Engineering</td>
+            <td>
+                <table>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                    <tr>
+                        <td>Operating System</td>
+                        <td>91</td>
+                    </tr>
+                    <tr>
+                        <td>Microprocessor</td>
+                        <td>93</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
