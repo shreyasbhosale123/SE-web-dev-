@@ -1,0 +1,54 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+      <title>Welcome Page</title>
+      
+      <style>
+           body {
+            background-color:lightgoldenrodyellow;
+            font-family: Arial;     
+            padding-top: 80px;  
+          } 
+ 
+           .box {
+            background-color: white;
+            width: 350px;
+            text-align: center;
+            margin: auto;
+            padding: 20px;
+            border: 3px solid black;
+           }            
+
+           h1 {
+            color: blue;
+           }
+
+           h2 {
+            color: darkred;
+           }
+      </style>
+</head>
+
+<body>
+
+    <div class = box> 
+
+        <?php
+
+        date_default_timezone_set("Asia/Kolkata");
+
+        echo"<h1>Welcome !</h1>";
+
+        echo"<h2> Current Date and Time :</h2>";
+
+        echo date("d-m-Y h:i:s A");
+
+        ?>
+   
+     </div>
+
+</body>
+
+</html>
