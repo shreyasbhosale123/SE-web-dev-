@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment 4 - Types of CSS</title>
+
+
+    <!-- <External CSS  -->
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+        body {
+            background-color: blanchedalmond;
+        }
+        
+        h2 {
+            color: blue;
+        }
+        
+        .internal-table {
+            border-collapse: collapse;
+            width: 40%;
+            border: 2px solid black;
+        }
+        
+        .internal-table th {
+            background-color: brown;
+            color: white;
+            border: 1px solid black;
+        }
+        
+        .internal-table td {
+            padding: 8px;
+            border: 1px solid black;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Types of CSS</h1>
+
+    <h2>1. Inline CSS</h2>
+
+    <p style="color: blueviolet; font-family: arial;">This paragraph is styled using Inline CSS.</p>
+
+    <table style="border-collapse: collapse; width: 40%; border: 2px solid black; ">
+
+        <tr>
+            <th style="background-color:seagreen; color: white; border: 1px solid black; ">Student Name</th>
+            <th style="background-color:seagreen; color: white; border: 1px solid black; ">Branch Name</th>
+        </tr>
+
+        <tr>
+            <td style="padding: 8px; border: 1px solid black; text-align: center; ">Dhruv</td>
+            <td style="padding: 8px; border: 1px solid black; text-align: center; ">CSE</td>
+        </tr>
+
+        <tr>
+            <td style="padding: 8px; border: 1px solid black; text-align: center; ">Tejasvi</td>
+            <td style="padding: 8px; border: 1px solid black; text-align: center; ">ENTC</td>
+        </tr>
+
+    </table>
+
+
+    <h2>2. Internal CSS</h2>
+
+    <p>This paragraph is style using Internal CSS.</p>
+
+    <table class="internal-table ">
+
+        <tr>
+            <th>Student Name</th>
+            <th>Roll No.</th>
+        </tr>
+
+        <tr>
+            <td>Dhruv</td>
+            <td>oo14</td>
+        </tr>
+
+        <tr>
+            <td>Tejasvi</td>
+            <td>0017</td>
+        </tr>
+
+    </table>
+
+
+    <h2>3. External CSS</h2>
+
+    <p class="ext-para">This Paragraph is styled using External CSS.</p>
+
+    <table class="ext-table">
+        <tr>
+            <th>Branch Name</th>
+            <th>Total Students</th>
+        </tr>
+
+        <tr>
+            <td>CSE</td>
+            <td>300</td>
+        </tr>
+
+        <tr>
+            <td>ENTC</td>
+            <td>400</td>
+        </tr>
+
+    </table>
+</body>
+
+</html>
+
+
+style.css
+
+.ext-para {
+    color: cadetblue;
+    font-family: fantasy;
+}
+
+.ext-table {
+    border-collapse: collapse;
+    width: 40%;
+    border: 2px solid black;
+}
+
+.ext-table th {
+    background-color: indigo;
+    color: white;
+    border: 1px solid black;
+}
+
+.ext-table td {
+    padding: 8px;
+    border: 1px solid black;
+    text-align: center;
+}
