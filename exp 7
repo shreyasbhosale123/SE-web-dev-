@@ -1,0 +1,116 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Content using DOM</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 20px;
+            width: 350px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+        
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+        
+        button {
+            padding: 10px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #e8f5e9;
+            border: 1px solid green;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>DOM Example</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="text" id="city" placeholder="Enter City">
+
+        <input type="number" id="age" placeholder="Enter Age">
+
+        <button onclick="showData()">Submit</button>
+
+        <button onclick="clearData()">Clear</button>
+
+        <div id="output"></div>
+
+    </div>
+
+    <script>
+        function showData() {
+
+            let name = document.getElementById("name").value;
+            let city = document.getElementById("city").value;
+            let age = document.getElementById("age").value;
+
+            let output = document.getElementById("output");
+
+            if (name === "" || city === "" || age === "") {
+
+                output.style.display = "block";
+                output.innerHTML = "Please fill all fields!";
+                output.style.backgroundColor = "#ffdddd";
+
+            } else {
+
+                output.style.display = "block";
+                output.style.backgroundColor = "#e8f5e9";
+
+                output.innerHTML =
+                    "<h3>User Details</h3>" +
+                    "<p><b>Name:</b> " + name + "</p>" +
+                    "<p><b>City:</b> " + city + "</p>" +
+                    "<p><b>Age:</b> " + age + "</p>";
+            }
+        }
+
+        function clearData() {
+
+            document.getElementById("name").value = "";
+            document.getElementById("city").value = "";
+            document.getElementById("age").value = "";
+
+            document.getElementById("output").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
