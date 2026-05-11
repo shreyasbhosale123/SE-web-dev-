@@ -1,0 +1,94 @@
+ASSIGNMENT 12 
+
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>Student Database</title> 
+ 
+    <style> 
+        body { 
+            font-family: Arial; 
+            background: #eef2f7; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        } 
+ 
+        .container { 
+            width: 700px; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0px 0px 10px gray; 
+        } 
+ 
+        h2 { 
+            text-align: center; 
+            color: #003366; 
+        } 
+ 
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 15px; 
+        } 
+ 
+        th, td { 
+            border: 1px solid #ccc; 
+            padding: 10px; 
+            text-align: center; 
+        } 
+ 
+        th { 
+            background: #003366; 
+            color: white; 
+        } 
+ 
+        tr:nth-child(even) { 
+            background: #f2f2f2; 
+        } 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+<div class="container"> 
+ 
+<h2>Student Database (Array)</h2> 
+ 
+<?php 
+// Creating array of students 
+$students = [ 
+    ["name" => "Dhanaji", "roll" => 101, "college" => "Sinhgad", "email" => "dhanaji@gmail.com"], 
+    ["name" => "Rahul", "roll" => 102, "college" => "MIT", "email" => "rahul@gmail.com"], 
+    ["name" => "Priya", "roll" => 103, "college" => "COEP", "email" => "priya@gmail.com"], 
+    ["name" => "Sanika", "roll" => 104, "college" => "VIT", "email" => "Sanika@gmail.com"] 
+]; 
+ 
+// Display in table 
+echo "<table>"; 
+echo "<tr> 
+        <th>Name</th> 
+        <th>Roll No</th> 
+        <th>College</th> 
+        <th>Email</th> 
+      </tr>"; 
+ 
+foreach ($students as $s) { 
+    echo "<tr>"; 
+    echo "<td>{$s['name']}</td>"; 
+    echo "<td>{$s['roll']}</td>"; 
+    echo "<td>{$s['college']}</td>"; 
+    echo "<td>{$s['email']}</td>"; 
+    echo "</tr>"; 
+} 
+ 
+echo "</table>"; 
+?> 
+ 
+</div> 
+ 
+</body> 
+</html>
